@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jeju-data": {
+      "command": ".venv/Scripts/python.exe",
+      "args": ["-m", "jeju_mcp.server"]
+    }
+  }
+}

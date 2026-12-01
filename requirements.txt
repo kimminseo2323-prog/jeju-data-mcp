@@ -1,0 +1,14 @@
+# Python 3.12. jeju-data-control-room 실행 패키지 + MCP SDK
+pandas==3.1.1
+numpy==2.5.4
+pyarrow==26.0.1          # parquet cache
+openpyxl==3.1.5          # data spec xlsx (document search)
+requests==2.34.2         # hub API, local judge model (Ollama)
+python-dotenv==1.2.4     # .env settings
+statsmodels==0.15.0      # STL decomposition (detection)
+holidays==0.108          # Korean public holidays
+rank-bm25==0.2.2         # document search (BM25)
+plotly==7.1.0            # charts
+streamlit==1.67.0        # web UI
+mcp==2.3.0
+pytest
